@@ -8,6 +8,10 @@ is at `0.1.0` and `backend/package.json` is at `1.0.0`, versioned independently 
 neither backed by git tags. Because there is no unified versioning convention to
 key off of, entries below are grouped by date and milestone instead of by version.
 
+## 2026-12-14 — Vite development server security update
+
+- Raised the minimum frontend Vite version to 6.4.6 for [CVE-2026-140097](docs/security/CVE-2026-140097.md).
+
 ## 2026-08-23 — Standards and dependency refresh
 
 - Adopted company PR and version-freshness documentation standards.
