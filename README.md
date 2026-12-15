@@ -117,7 +117,7 @@ Deciwatcher/
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 18+ for the API. The optional [watch mode](https://nodejs.org/download/release/latest-v20.x/docs/api/cli.html#--watch) requires Node.js 18.11 or newer. Use a supported LTS release for development.
 - MySQL 5.7+ (or MariaDB 10.3+)
 - Arduino IDE with **ESP8266** board package installed
 
@@ -135,7 +135,7 @@ mysql -u root -p capstone < backend/dbBackup.sql
 cd backend
 cp .env.example .env        # then edit .env with your DB credentials
 npm install
-npm start                   # or: npm run dev  (nodemon auto-reload)
+npm start                   # or: npm run dev  (Node's built-in file watcher)
 # → Listening on port 3001
 ```
 

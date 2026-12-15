@@ -8,6 +8,18 @@ is at `0.1.0` and `backend/package.json` is at `1.0.0`, versioned independently 
 neither backed by git tags. Because there is no unified versioning convention to
 key off of, entries below are grouped by date and milestone instead of by version.
 
+## 2026-12-15 — Dependency and file watcher maintenance
+
+- Switched the backend development command to Node's built-in watcher.
+  This removes the dependency on nodemon and the affected minimatch 10.x
+  tree described in [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4).
+  Development watch mode requires Node 18.11 or newer.
+- Updated Express to 4.22.3 and mysql2 to 3.26.7. The backend resolves
+  qs 6.17.1. The production start command and database schema are unchanged.
+- Refreshed browserslist to 4.29.6 and baseline-browser-mapping to 2.11.44.
+  Both frontend start commands retain the Vite 6.4.6 loopback default.
+- Run `npm ci` separately in `backend` and `frontend` after updating.
+
 ## 2026-12-14 — Vite development server security update
 
 - Raised the minimum frontend Vite version to 6.4.6 for [CVE-2026-140097](docs/security/CVE-2026-140097.md).
